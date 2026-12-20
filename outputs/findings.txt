@@ -1,0 +1,49 @@
+
+NETFLIX COUNTRY-WISE CONTENT ANALYSIS
+=====================================
+
+DATASET OVERVIEW
+----------------
+Total Netflix Titles: 8790
+Missing Country Records: 287
+Unique Countries: 85
+Total Title-Country Associations: 8503
+
+TOP COUNTRY
+-----------
+Country: United States
+Associated Titles: 3240
+
+TOP 5 COUNTRIES
+---------------
+       Country  Content_Count
+ United States           3240
+         India           1057
+United Kingdom            638
+      Pakistan            421
+        Canada            271
+
+KEY INSIGHTS
+------------
+1. United States has the highest number of
+   Netflix titles associated with it.
+
+2. The analysis covers 85 unique countries.
+
+3. Some titles are associated with multiple countries,
+   so total country-title associations can exceed
+   the number of Netflix titles.
+
+4. 287 records have missing
+   country information and were excluded from
+   country-wise counting.
+
+CONCLUSION
+----------
+The analysis highlights the countries most frequently
+associated with Netflix content and provides a
+country-wise ranking for further business analysis.
+
+Note: Country counts represent title-country
+associations in the dataset, not necessarily
+independent production counts.
