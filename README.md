@@ -90,7 +90,7 @@ The following chart presents the top 10 countries based on their associated Netf
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ishitamehra-create/Auspify_Netflix_Country_Analysis
 ```
 
 ### 2. Navigate to the Project Folder
